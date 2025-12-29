@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oseoluwa's portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <style>
+        .contactme:hover{
+            transform: translateY(-5px);
+            transition-duration: 5s;
+        }
+        .contactme:active{
+            transform: scale(0.8);
+            transition-duration: 2s;
+        }
+        .nav-link:hover{
+            transform: translateY(-3px);
+            transition-duration: 2s;
+        }
+        .nav-link:active{
+            transform: scale(0.9);
+            transition-duration: 1s;
+        }
+        .full{
+            opacity: 0;
+            animation: fadein 2s ease-in forwards;
+        }
+        .stack{
+            opacity: 0;
+            animation: fadein 3s ease-in forwards;
+            animation-delay: 1s;
+        }
+        .tech{
+            opacity: 0;
+            animation: fadein 2s ease-in forwards;
+        }
+        @keyframes fadein {
+            to{
+                opacity: 1;
+            }
+        }
+        .me{
+             box-shadow: 5px 5px 15px white;
+             animation: bounce 5s infinite linear alternate;
+            }
+        @keyframes bounce {
+             0%{
+                 transform: translateY(0);
+             }
+             100%{
+                 transform: translateY(-30px);
+             }
+        }
+        .nd{
+    animation: nd 2.5s infinite linear alternate;
+}
+@keyframes nd {
+     0%{
+        transform: translateY(0);
+    }
+    100%{
+        transform: translateY(-20px);
+    }
+}
+.rd{
+    animation: rd 3s infinite linear alternate;
+}
+@keyframes rd {
+     0%{
+        transform: translateY(0);
+    }
+    100%{
+        transform: translateY(-20px);
+    }
+}
+.th{
+    animation: th 3.5s infinite linear alternate;
+}
+@keyframes th {
+     0%{
+        transform: translateY(0);
+    }
+    100%{
+        transform: translateY(-20px);
+    }
+}
+.ths{
+    animation: ths 4s infinite linear alternate;
+}
+@keyframes ths {
+     0%{
+        transform: translateY(0);
+    }
+    100%{
+        transform: translateY(-20px);
+    }
+}
+.card{
+    background-color: black;
+    height: auto;
+    border: 1px solid white;
+    width: auto;
+}
+.live{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+.motherdiv7{
+    height: auto;
+    padding-top: 50px;
+}
+.motherdiv5{
+    color: white;
+    height: 70vh;
+}
+</style>
+</head>
+<body style="background-color: black; scroll-behavior: smooth;">
+    <nav class="navbar navbar-expand-lg d-flex sticky-top justify-content-between bg-black" style="z-index: 10;">
+<div class="container">
+    <div>
+        <a href="" class="navbar-brand"><img src="image/grok_1766417918576-removebg-preview.png" alt="" width="130vw"></a>
+    </div>
+    <button  class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarlinks">
+        <img src="image/ri--menu-3-line.svg" width="40px" alt="">
+    </button>
+    <div class="collapse navbar-collapse" id="navbarlinks">
+        <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+                <a href="#home" class="nav-link fw-bold mx-3 text-light
+                ">Home</a>
+            </li>
+
+            <li class="nav-item">
+                <a href="#about" class="nav-link text-light mx-3">About</a>
+            </li>
+
+            <li class="nav-item">
+                <a href="#skills" class="nav-link text-light mx-3">Skills</a>
+            </li>
+
+            <li class="nav-item">
+                <a href="#projects" class="nav-link text-light mx-3">Projects</a>
+            </li>
+
+            <li class="nav-item">
+                <a href="#contact" class="nav-link text-light mx-3">Contact</a>
+            </li>
+        </ul>
+    </div>
+</div>
+    </nav>
+<div id="home" class="container-fluid w-100 d-md-flex justify-content-center" style="padding: 80px;">
+    <div class="left pt-5 w-100">
+        <span class="text-light" style="font-size: 63px;">Hi i'm Oseoluwa</span> <br>
+        <span class="full text-light fw-medium fs-4" >A fullstack developer, an expert in installations of security devices, solar powered systems and devices</span><br><br>
+        <span class="stack text-light fw-bold fs-6">"Crafting modern, responsive and user-friendly websites
+with passion and precision, installing and fixing <br>
+        Empowering homes and businesses with sustainable energy, smart, reliable, and future ready <br>
+    
+        Protecting what matters most with smart, seamless security systems"</span> <br><br>
+        <a href="">
+            <button class="btn btn-secondary rounded-pill contactme"><a href="" style="text-decoration: none; color: white;">contact me</a></button>
+
+        </a>
+    </div>
+    <div class="right w-100 pt-5 px-5">
+        <img src="image/Clipped_image_20251222_143226.png" class="rounded-circle me" style="width: 35vw;" alt="">
+    </div>
+</div>
+
+<div id="about" class="container-fluid px-5 py-5 text-center" style="border-radius: 100px 0px 100px 0px;border: 4px solid white; margin-top: 80px; width:90vw;">
+    <span class="text-light fs-1">About Me</span> <br>
+<span class="text-light">Hi there! I'm a passionate and curious creator with a love for turning ideas into impactful digital experiences and smart physical solutions. Whether I'm designing sleek interfaces, writing clean code, installing advanced security systems, or setting up reliable solar power solutions, I thrive on combining creativity, precision, and purpose.
+<br>
+I believe in continuous learning, collaboration, and building things that make people's lives better—online and offline. My journey has taken me through exciting projects: from personal websites and team-driven apps to residential solar installations and commercial-grade surveillance systems. Each one has taught me something new about technology, problem-solving, and the power of innovation.</span>
+</div>
+
+<div id="skills" class="container-fluid" style="padding-top: 120px;">
+    <center><span style="font-size: 40px;" class="text-light">My skills</span></center>
+    <div class="">
+        <span class="tech ps-4 fs-4 pt-5 text-light">Technologies I work with in programming:</span>
+         <div class="skills ps-5">
+            <img src="image/html-removebg-preview.png" alt="" width="50vw" class="st" style="margin: 40px;">
+            <img src="image/css-removebg-preview.png" alt="" width="50vw" class="nd" style="margin: 40px;">
+            <img src="image/java-removebg-preview.png" alt="" width="50vw" class="rd" style="margin: 40px;">
+            <img src="image/skill-icons--bootstrap.svg" alt="" width="50vw" class="th" style="margin: 40px;">
+            <img src="image/uiw--github-o.svg" alt="" width="50vw" class="ths" style="margin: 40px;">
+    </div>
+    <div class="">
+        <span class="tech ps-4 fs-4 pt-5 text-light">Technologies I work with in security devices installations:</span>
+         <div class="skills ps-5">
+            <img src="image/ubox.jfif" alt="" width="50vw" class="st" style="margin: 40px;">
+            <img src="image/v380.jfif" alt="" width="50vw" class="nd" style="margin: 40px;">
+            <img src="image/okam.jpg" alt="" width="50vw" class="rd" style="margin: 40px;">
+            <img src="image/homealarm.jpg" alt="" width="50vw" class="rd" style="margin: 40px;"> <br>
+            <span class="text-light">I am open to working with new technologies</span>
+    </div>
+    
+    </div>
+
+</div>
+
+<div id="projects" class="container-fluid" style="padding-top: 150px;">
+    <center><span class="text-light" style="font-size: 50px;">My projects</span></center><br>
+    <span class="text-light fs-4 mt-5">Projects I have worked on in programming:</span> <br>
+<div class="d-md-flex w-100">
+        
+    <div class="card w-75 p-3 rounded-5 m-5">
+    <img src="image/ai website.jpg" alt="" class="w-100 rounded-4"><br>
+    <span class="fw-medium m-2 text-light">
+        Landing page of a website costructed using prompt engineering
+    </span>
+    
+    <div class="d-flex gap-4 w-100">
+        <button class="contactme btn btn-xs btn-secondary d-inline rounded-pill w-100"><a href="https://github.com/ajimatioseoluwa-cyber/ai-website" class="live"><img src="image/github.png" alt="" width="20vw"> Github</a></button>
+        <button class="contactme btn btn-xs btn-primary d-inline rounded-pill w-100"><a href="https://ai-website-orcin-iota.vercel.app/" class="live"><img src="image/solar--play-outline.svg" alt="" width="20vw"> Live Demo</a></button>
+    </div>
+    </div>
+
+    <div class="card w-75 p-3 rounded-5 m-5">
+    <img src="image/try.jpg" alt="" class="w-100 rounded-4"><br>
+    <span class="fw-medium m-2 text-light">
+        The cloned landing page of the Dribbble website, fully  responsive, constructed with bootstrap,html and css
+    </span>
+    
+    <div class="d-flex gap-4 w-100">
+        <button class="contactme btn btn-xs btn-secondary d-inline rounded-pill w-100"><a href="https://github.com/ajimatioseoluwa-cyber/levelone-project" class="live"><img src="image/github.png" alt="" width="20vw"> Github</a></button>
+        <button class="contactme btn btn-xs btn-primary d-inline rounded-pill w-100"><a href="https://levelone-project.vercel.app/" class="live"><img src="image/solar--play-outline.svg" alt="" width="20vw"> Live Demo</a></button>
+    </div>
+    </div>
+
+    <div class="card w-75 p-3 rounded-5 m-5">
+    <img src="image/vercel cred.jpg" alt="" class="w-100 rounded-4"><br>
+    <span class="fw-medium m-2 text-light">
+        The cloned landing page of the Credpal website, fully  responsive, constructed with bootstrap,html and css
+    </span>
+    
+    <div class="d-flex gap-4 w-100">
+        <button class="contactme btn btn-xs btn-secondary d-inline rounded-pill w-100"><a href="https://github.com/ajimatioseoluwa-cyber/credpal-clone" class="live"><img src="image/github.png" alt="" width="20vw"> Github</a></button>
+        <button class="contactme btn btn-xs btn-primary d-inline rounded-pill w-100"><a href="https://credpal-clone.vercel.app/" class="live"><img src="image/solar--play-outline.svg" alt="" width="20vw"> Live Demo</a></button>
+    </div>
+    </div>
+</div>
+<span class="text-light fs-4 mt-5">Projects I have worked on in security devices installations:</span> <br> <br>
+<div class="container-fluid d-md-flex justify-content-center gap-4">
+    <div class="card w-100" style="height: 60%;">
+        <video src="image/20251024_134108.mp4" class="w-auto" controls></video>
+        <div class="card-body">
+            <p class="card-text text-light">This is when I went to install a solar powered PTZ CCTV camera it works perfectly and no complaints from the user</p>
+        </div>
+    </div>
+    <div class="card w-100" style="height: 60%;">
+        <img src="image/img1.jpg" alt="">
+        <div class="card-body">
+            <p class="card-text text-light">This is when I went to install a solar powered PTZ CCTV camera it works perfectly and no complaints from the user</p>
+        </div>
+    </div>
+    <div class="card w-100" style="height: 60%;">
+        <img src="image/img3.jpg" alt="">
+        <div class="card-body">
+            <p class="card-text text-light">This is when I went to install a solar powered PTZ CCTV camera it works perfectly and no complaints from the user</p>
+        </div>
+    </div>
+</div>
+<span class="text-light fs-4 py-4">Projects I have worked on in security devices installations:</span> <br> <br>
+<div class="container-fluid d-md-flex justify-content-center gap-4">
+    <div class="card w-100" style="height: 60%;">
+        <img src="image/simg1.jpg" alt="">
+        <div class="card-body">
+            <p class="card-text text-light">This was when I went to install a solar power system in a church it works perfectly and no complaints from the user</p>
+        </div>
+    </div>
+    <div class="card w-100" style="height: 60%;">
+        <img src="image/simg2.jpg" alt="">
+        <div class="card-body">
+            <p class="card-text text-light">This was when I went to install a solar power system in a church it works perfectly and no complaints from the user</p>
+        </div>
+    </div>
+    <div class="card w-100" style="height: 60%;">
+        <img src="image/simg3.jpg" alt="">
+        <div class="card-body">
+            <p class="card-text text-light">This was when I went to install a solar power system in a church it works perfectly and no complaints from the user</p>
+        </div>
+    </div>
+</div>
+
+<div class="motherdiv5 w-100 text-center" style="padding-top: 150px;" id="contact">
+    <span class="fw-bold fs-4" style="color: white;">contact me through:</span> <br>
+    <span class="fw-bold fs-4 text-light">click on the app image to redirect</span>
+    <div class="m-5">
+        <a href="https://x.com/AjmatiOse?t=1v_VrLvjBX4mVwjKmWPR5w&s=08" class="mx-3"><img src="image/prime--twitter.svg" alt="" class="hov" width="50vw"></a>
+        <a href="http://t.me/Crismonmoon" class="mx-2"><img src="image/logos--telegram.svg" alt="" class="hov" width="50vw"></a>
+        <a href="https://wa.me/qr/6HMCVH7CJYAFM1" class="mx-2"><img src="image/logos--whatsapp-icon.svg" alt="" class="hov" width="50vw"></a>
+        <a href="mailto:ajimatioseoluwa5@gmail.com" class="mx-2"><img src="image/logos--google-gmail.svg" alt="" class="hov" width="50vw"></a>
+    </div>
+    <p class="fw-medium fs-4 text-light">If the whatsapp link is not working: <br>
+        <img src="image/logos--whatsapp-icon.svg" alt="" width="50vw">: 09048276208
+    </p>
+</div>
+<div class="motherdiv7">
+    <hr style="color: white;">
+    <p class="copyright fw-medium text-secondary-subtle text-light"><img src="image/copyright_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.svg" alt="" width="20vw"> 2025. All rights reserved</p>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
+</body>
+</html>
